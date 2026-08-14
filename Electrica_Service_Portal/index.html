@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OskiloVolt Electrical Service Portal</title>
+
+    <link rel="icon" href="images/logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+
+<div class="logo-container">
+
+<img src="images/logo.png"
+alt="OskiloVolt Logo"
+class="logo">
+
+<div>
+
+<h1>OskiloVolt</h1>
+
+<p>Your Trusted Electrical Service Partner</p>
+
+<small>Fast, Safe &amp; Reliable Electrical Solutions</small>
+
+</div>
+
+</div>
+
+<nav>
+    
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+
+<li class="login-dropdown">
+
+    <li class="login-dropdown">
+
+    <a href="#" class="login-btn" onclick="toggleLoginMenu(); return false;">
+        Login ▾
+    </a>
+
+    <div id="loginMenu" class="login-menu">
+
+        <!-- Customer Login -->
+        <a href="#booking">
+            👤 Customer Login
+        </a>
+
+        <!-- Technician Login -->
+        <a href="technician.html">
+            🔧 Technician Login
+        </a>
+
+        <!-- Administrator Login -->
+        <a href="admin.html">
+            🛠️ Administrator Login
+        </a>
+
+    </div>
+
+</li>
+
+</li>
+
+</ul>
+
+<div id="customerMessage" class="customer-message">
+    <h2>Welcome!</h2>
+    <p>Please book a technician below.</p>
+</div>
+
+</nav>
+
+
+</header>
+
+<p id="loginMessage"></p>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+    <section id="booking" class="form-section">
+
+    <h2>Book an Electrician</h2>
+
+    <!-- Your booking form here -->
+
+</section>
+
+<div class="hero-text">
+
+<h2>Need an Electrician?</h2>
+
+<p>
+    Book a qualified technician within minutes.
+    Report electrical faults, request emergency repairs,
+    and receive professional electrical services from trusted experts.
+    </p>
+
+    <button onclick="showTips()">
+    Electrical Safety Tips
+    </button>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="images/electrician.png" width="350" height="250">
+
+        <img src="images/wiring.jpg" width="350" height="250">
+
+        <img src="images/repair.jpg" width="350" height="250">
+
+        <img src="images/electricann.jpg" width="350" height="250">
+
+    </div>
+
+</section>
+
+<!-- ================= BOOKING FORM ================= -->
+
+<section class="form-section">
+
+<h2>Book an Electrician</h2>
+
+<form id="bookingForm">
+
+<input type="text"
+               id="name"
+               placeholder="Full Name"
+               required>
+
+<input type="tel"
+               id="phone"
+               placeholder="Phone Number"
+               required>
+
+<input type="email"
+               id="email"
+               placeholder="Email Address">
+
+<select id="problem">
+
+<option value="">Select Electrical Problem</option>
+
+<option>Power Failure</option>
+<option>Faulty Wiring</option>
+<option>Socket Repair</option>
+<option>Circuit Breaker Issue</option>
+<option>Generator Installation</option>
+<option>Solar Installation</option>
+
+</select>
+
+<select id="urgency">
+
+<option>Normal</option>
+<option>Urgent</option>
+<option>Emergency</option>
+
+</select>
+
+<textarea
+            id="description"
+            placeholder="Describe your electrical problem..."
+            required></textarea>
+
+<label><strong>Upload Fault Image</strong></label>
+
+<input type="file">
+
+<button type="submit">
+            Book Technician
+</button>
+
+</form>
+
+<p id="message"></p>
+
+</section>
+
+<!-- ================= WHY CHOOSE US ================= -->
+
+<section class="gallery">
+
+<h2>Why Choose OskiloVolt?</h2>
+
+<div class="gallery-box">
+
+<div class="card">
+
+<h3>Certified Technicians</h3>
+
+<p>
+    Qualified professionals for every electrical task.
+</p>
+
+</div>
+
+<div class="card">
+
+    <img src="images/light.jpg"
+                 alt="Emergency">
+
+<h3>24/7 Emergency Support</h3>
+
+<p>
+    Fast response for urgent electrical problems.
+</p>
+
+</div>
+
+<div class="card">
+
+    <img src="images/solar.jpg"
+            alt="Solar">
+
+<h3>Solar Installation</h3>
+
+<p>
+    Professional solar power solutions for homes and businesses.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about" class="about-section">
+
+<h2>About OskiloVolt</h2>
+
+<div class="about-container">
+
+<div class="about-image">
+
+<img src="images/electrician.png"
+            alt="About OskiloVolt">
+
+</div>
+
+<div class="about-text">
+
+<p>
+
+    <strong>OskiloVolt Electrical Service Portal</strong>
+    is a web-based platform designed to connect customers with qualified and reliable electrical technicians.
+</p>
+
+<p>
+
+Our goal is to make it easy for homes, businesses, and organizations to book
+professional electrical services anytime.
+
+</p>
+
+<p>
+
+We provide emergency repairs,
+house wiring,
+solar installation,
+generator installation,
+maintenance,
+and inspections.
+
+</p>
+
+<h3>Our Mission</h3>
+
+<p>
+
+To provide fast, safe, and affordable electrical services.
+
+</p>
+
+<h3>Our Vision</h3>
+
+<p>
+
+To become Nigeria's leading online electrical service platform.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= SERVICES ================= -->
+
+<section id="services" class="services-section">
+
+<h2>Our Services</h2>
+
+<div class="services-container">
+
+<div class="service-card">
+
+<h3>Electrical Wiring</h3>
+
+<p>
+Professional wiring,
+repairs,
+socket installation,
+and breaker maintenance.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<h3>Solar Installation</h3>
+
+<p>
+Solar installation,
+generator installation,
+lighting systems,
+and emergency electrical services.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact" class="contact-section">
+
+<h2>Contact Us</h2>
+
+<p>
+We'd love to hear from you.
+</p>
+
+<div class="contact-info">
+
+<div class="contact-card">
+
+<h3>📍 Address</h3>
+
+<p>Kano, Zaria Road, Nigeria</p>
+
+</div>
+
+<div class="contact-card">
+
+<h3>📞 Phone</h3>
+
+<p>+234 8188774701</p>
+
+</div>
+
+<div class="contact-card">
+
+<h3>✉️ Email</h3>
+
+<p>info@oskilovolt.com</p>
+
+</div>
+
+<div class="contact-card">
+
+<h3>🕒 Working Hours</h3>
+
+<p>Monday – Sunday</p>
+
+<p>8:00 AM – 6:00 PM</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<a href="index.html" class="home-btn">🏠 Home</a>
+
+<p>© 2026 OskiloVolt Electrical Service Partner</p>
+
+<p>Powering Homes • Connecting Professionals ⚡</p>
+
+
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
